@@ -1,0 +1,20 @@
+{
+  "name": "yalla-ride-support-socket-server",
+  "version": "1.0.0",
+  "description": "Socket.IO realtime server for support ticket chat",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@socket.io/redis-adapter": "^8.2.1",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.2",
+    "socket.io": "^4.8.1"
+  }
+}
+

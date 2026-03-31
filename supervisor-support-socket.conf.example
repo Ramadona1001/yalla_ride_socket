@@ -1,0 +1,12 @@
+[program:yalla_support_socket]
+process_name=%(program_name)s_%(process_num)02d
+directory=/var/www/yalla_ride/socket-server
+command=/usr/bin/node src/server.js
+autostart=true
+autorestart=true
+redirect_stderr=true
+stdout_logfile=/var/log/supervisor/yalla_support_socket.log
+stopwaitsecs=10
+user=www-data
+environment=NODE_ENV=production
+
